@@ -39,7 +39,7 @@ data = {
 df = pd.DataFrame(data)
 
 print("=" * 50)
-print("📊 Our Student Dataset")
+print("Our Student Dataset")
 print("=" * 50)
 print(df.to_string(index=False))
 print(f"\nTotal students in dataset: {len(df)}")
@@ -66,8 +66,8 @@ X_train, X_test, y_train, y_test = train_test_split(
     X, y, test_size=0.2, random_state=42
 )
 
-print(f"\n✅ Training samples : {len(X_train)}")
-print(f"✅ Testing  samples : {len(X_test)}")
+print(f"\nTraining samples : {len(X_train)}")
+print(f"Testing  samples : {len(X_test)}")
 
 
 # ----- STEP 5: Create and Train the Model -----
@@ -79,7 +79,7 @@ model.fit(X_train, y_train)  # ← This is where the learning happens!
 
 # The model found a line: Score = (slope × Hours) + intercept
 print("\n" + "=" * 50)
-print("📈 What the Model Learned")
+print("What the Model Learned")
 print("=" * 50)
 print(f"  Slope (m)     : {model.coef_[0]:.2f}")
 print(f"  Intercept (b) : {model.intercept_:.2f}")
@@ -97,11 +97,11 @@ rmse = np.sqrt(mse)
 r2 = r2_score(y_test, y_pred_test)
 
 print("\n" + "=" * 50)
-print("🧪 Model Performance on Test Data")
+print("Model Performance on Test Data")
 print("=" * 50)
 print(f"  RMSE (Root Mean Squared Error) : {rmse:.2f}")
 print(f"  R² Score (Accuracy)            : {r2:.4f}")
-print(f"\n  💡 R² of {r2:.2f} means the model explains")
+print(f"\n  R² of {r2:.2f} means the model explains")
 print(f"     {r2*100:.1f}% of the variation in scores — excellent!")
 
 
@@ -132,7 +132,7 @@ plt.plot(X_line, y_line, color="#E53935", linewidth=2.5,
 # Labels and formatting
 plt.xlabel("Hours Studied", fontsize=13)
 plt.ylabel("Exam Score", fontsize=13)
-plt.title("🎓 Student Score Predictor — Linear Regression", fontsize=15, fontweight="bold")
+plt.title("Student Score Predictor — Linear Regression", fontsize=15, fontweight="bold")
 plt.legend(fontsize=11)
 plt.xlim(0, 11)
 plt.ylim(20, 105)
@@ -144,7 +144,7 @@ plt.annotate(f"R² = {r2:.4f}", xy=(1, 95), fontsize=12,
 plt.tight_layout()
 plt.savefig("/mnt/user-data/outputs/score_predictor_plot.png", dpi=150)
 plt.show()
-print("\n📊 Plot saved as 'score_predictor_plot.png'")
+print("\nPlot saved as 'score_predictor_plot.png'")
 
 
 # ----- STEP 8: Predict score for a new student -----
@@ -158,14 +158,14 @@ while True:
     try:
         user_hours = float(input("\nEnter study hours to predict score (e.g. 6.5): "))
         if user_hours < 0:
-            print("⚠️  Hours can't be negative. Try again.")
+            print("Hours can't be negative. Try again.")
             continue
         if user_hours > 24:
-            print("⚠️  Nobody studies more than 24 hours a day! Try again.")
+            print("Nobody studies more than 24 hours a day! Try again.")
             continue
         break
     except ValueError:
-        print("⚠️  Please enter a valid number (e.g. 5 or 7.5).")
+        print("Please enter a valid number (e.g. 5 or 7.5).")
 
 # Predict using the model
 predicted_score = model.predict([[user_hours]])[0]
@@ -173,22 +173,22 @@ predicted_score = model.predict([[user_hours]])[0]
 # Cap score between 0 and 100 (scores can't exceed 100%)
 predicted_score = max(0, min(100, predicted_score))
 
-print(f"\n  📚 Hours studied    : {user_hours}")
-print(f"  🎯 Predicted score  : {predicted_score:.1f} / 100")
+print(f"\n  Hours studied    : {user_hours}")
+print(f"  Predicted score  : {predicted_score:.1f} / 100")
 
 # Give a friendly grade message
 if predicted_score >= 90:
-    grade = "A+ 🏆 Outstanding!"
+    grade = "A+ Outstanding!"
 elif predicted_score >= 75:
-    grade = "A  🌟 Great job!"
+    grade = "A  Great job!"
 elif predicted_score >= 60:
-    grade = "B  👍 Good work!"
+    grade = "B  Good work!"
 elif predicted_score >= 45:
-    grade = "C  📖 Keep studying!"
+    grade = "C  Keep studying!"
 else:
-    grade = "D  💪 More effort needed!"
+    grade = "D  More effort needed!"
 
-print(f"  📝 Grade            : {grade}")
+print(f"  Grade            : {grade}")
 print("\n" + "=" * 50)
-print("✅ Project complete! Happy learning 🎓")
+print("Project complete! Happy learning 🎓")
 print("=" * 50)
