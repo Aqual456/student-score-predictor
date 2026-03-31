@@ -1,10 +1,10 @@
-# 🎓 Student Score Predictor — Linear Regression
+# Student Score Predictor — Linear Regression
 
 A beginner-friendly Machine Learning project that predicts a student's exam score based on hours studied, built using Python and scikit-learn.
 
 ---
 
-## 📌 What This Project Does
+##  What This Project Does
 
 Given a dataset of students (hours studied vs exam score), this project:
 - Trains a **Linear Regression** model using scikit-learn
@@ -14,7 +14,7 @@ Given a dataset of students (hours studied vs exam score), this project:
 
 ---
 
-## 🛠️ Tech Stack
+##  Tech Stack
 
 | Library | Purpose |
 |---|---|
@@ -25,7 +25,7 @@ Given a dataset of students (hours studied vs exam score), this project:
 
 ---
 
-## 📊 Model Results
+## Model Results
 
 | Metric | Value |
 |---|---|
@@ -58,9 +58,9 @@ python student_score_predictor.py
 **4. Enter study hours when prompted**
 ```
 Enter study hours to predict score (e.g. 6.5): 7
-  📚 Hours studied    : 7.0
-  🎯 Predicted score  : 79.1 / 100
-  📝 Grade            : A  🌟 Great job!
+  Hours studied    : 7.0
+  Predicted score  : 79.1 / 100
+  Grade            : A Great job!
 ```
 
 ---
@@ -69,13 +69,13 @@ Enter study hours to predict score (e.g. 6.5): 7
 
 The script saves a regression plot as `score_predictor_plot.png`:
 
-- 🔵 Blue dots = actual data points  
-- 🔴 Red line = regression line predicted by the model  
-- 🟠 Orange dots = test data points (hidden during training)
+- Blue dots = actual data points  
+- Red line = regression line predicted by the model  
+- Orange dots = test data points (hidden during training)
 
 ---
 
-## 📁 Project Structure
+## Project Structure
 
 ```
 student-score-predictor/
@@ -86,7 +86,7 @@ student-score-predictor/
 
 ---
 
-## 🧠 Concepts Covered
+## Concepts Covered
 
 - Supervised Learning
 - Linear Regression
@@ -96,6 +96,6 @@ student-score-predictor/
 
 ---
 
-## 👤 Author
+## Author
 
 **Sujal Yadavi** — [@Aqual456](https://github.com/Aqual456)
